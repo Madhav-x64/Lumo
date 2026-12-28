@@ -1,0 +1,24 @@
+#,From,To,Colour
+1,"Driver 1 12V","PS1 OUT+",#e53935
+2,"Driver 1 GND","PS1 OUT−",#263238
+3,"OUT 1 +","Driver 1 OUT4",#e53935
+4,"OUT 1 −","Driver 1 OUT3",#263238
+5,"OUT 2 +","Driver 1 OUT2",#e53935
+6,"OUT 2 −","Driver 1 OUT1",#263238
+7,"Nano 1 VIN","Driver 1 5V",#e53935
+8,"Nano 1 GND","Driver 1 GND",#263238
+9,"S3 AO","Nano 1 A0",#1e88e5
+10,"S3 GND","Nano 1 GND",#263238
+11,"S3 VCC","Nano 1 5V",#e53935
+12,"S1 AO","Nano 1 A1",#eceff1
+13,"S1 GND","Nano 1 GND",#263238
+14,"S1 VCC","Nano 1 5V",#e53935
+15,"S2 AO","Nano 1 A2",#1e88e5
+16,"S2 GND","Nano 1 GND",#263238
+17,"S2 VCC","Nano 1 5V",#e53935
+18,"Driver 1 ENB","Nano 1 D2",#eceff1
+19,"Driver 1 IN4","Nano 1 D3",#f4c20d
+20,"Driver 1 IN3","Nano 1 D4",#43a047
+21,"Nano 1 D2","Driver 1 ENA",#1e88e5
+22,"Nano 1 D3","Driver 1 IN2",#fb8c00
+23,"Nano 1 D4","Driver 1 IN1",#8e24aa
